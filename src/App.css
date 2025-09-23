@@ -40,3 +40,8 @@
 .read-the-docs {
   color: #888;
 }
+
+header {
+  top: 0;
+  margin-bottom: 100px;
+}
